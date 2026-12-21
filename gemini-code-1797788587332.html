@@ -1,0 +1,60 @@
+<nav class="apex-wiki-nav" aria-label="Apex Betting Bot Wiki navigation">
+  <a class="apex-btn" href="#twitchbot">TwitchBot</a>
+  <a class="apex-btn" href="#dashboard">Dashboard</a>
+  <a class="apex-btn" href="#commands">Commands</a>
+  <a class="apex-btn is-active" href="#wiki">Wiki</a>
+  <a class="apex-btn" href="#events">Events</a>
+  <a class="apex-btn" href="#leaderboard">Leaderboard</a>
+  <a class="apex-btn" href="#betting">Betting</a>
+</nav>
+
+<style>
+  .apex-wiki-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px;
+    background: #090506;
+    border: 1px solid rgba(255, 42, 42, 0.35);
+    border-radius: 6px;
+  }
+
+  .apex-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 11.5mm;
+    min-height: 43px;
+    padding: 0 14px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff5f5;
+    background: linear-gradient(180deg, #2b090c 0%, #120406 55%, #240609 100%);
+    border: 1px solid #ff2e2e;
+    border-radius: 4px;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 180, 180, 0.25),
+      0 0 10px rgba(255, 25, 25, 0.25);
+    text-shadow: 0 1px 2px #000, 0 0 8px rgba(255, 40, 40, 0.65);
+    transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+  }
+
+  .apex-btn:hover,
+  .apex-btn.is-active {
+    background: linear-gradient(180deg, #5c0d14 0%, #240609 60%, #3d090e 100%);
+    border-color: #ff6b6b;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 220, 220, 0.4),
+      0 0 14px rgba(255, 46, 46, 0.55);
+  }
+
+  .apex-btn:active {
+    transform: translateY(1px);
+  }
+</style>
